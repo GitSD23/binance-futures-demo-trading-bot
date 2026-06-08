@@ -1,0 +1,50 @@
+2026-06-08 13:58:50,333 | INFO | bot.client | API request POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1780907330333, 'recvWindow': 5000}
+2026-06-08 13:58:50,999 | INFO | bot.client | API response status=200 body={'orderId': 14486679162, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': '5UoqfF5ndbjxULw2TrSXpO', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQty': '0.0010', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780907331079}
+2026-06-08 13:58:55,940 | INFO | bot.client | API request POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '65000', 'newOrderRespType': 'RESULT', 'timeInForce': 'GTC', 'timestamp': 1780907335940, 'recvWindow': 5000}
+2026-06-08 13:58:56,581 | INFO | bot.client | API response status=200 body={'orderId': 14486684154, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'K8VRzYaDh2Jm7e6qNDQlWj', 'price': '65000.00', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQty': '0.0010', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780907336659}
+2026-06-08 13:59:48,339 | INFO | bot.client | API request POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '75000', 'newOrderRespType': 'RESULT', 'timeInForce': 'GTC', 'timestamp': 1780907388339, 'recvWindow': 5000}
+2026-06-08 13:59:48,954 | ERROR | bot.client | API error status=400 body={"code":-4016,"msg":"Limit price can't be higher than 66226.34."}
+Traceback (most recent call last):
+  File "C:\Users\MY  PC\OneDrive\Documents\Trading Bot on Binance Futures Testnet\bot\client.py", line 77, in _signed_request
+    with urlopen(request, timeout=self.timeout) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+2026-06-08 13:59:55,036 | INFO | bot.client | API request POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '65000', 'newOrderRespType': 'RESULT', 'timeInForce': 'GTC', 'timestamp': 1780907395036, 'recvWindow': 5000}
+2026-06-08 13:59:55,681 | INFO | bot.client | API response status=200 body={'orderId': 14486735727, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'WF1HhKyQyKSyHOeLO5gVWp', 'price': '65000.00', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQty': '0.0010', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780907395754}
+2026-06-08 14:00:03,211 | INFO | bot.client | API request POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '45000', 'newOrderRespType': 'RESULT', 'timeInForce': 'GTC', 'timestamp': 1780907403211, 'recvWindow': 5000}
+2026-06-08 14:00:03,857 | ERROR | bot.client | API error status=400 body={"code":-4164,"msg":"Order's notional must be no smaller than 50 (unless you choose reduce only)."}
+Traceback (most recent call last):
+  File "C:\Users\MY  PC\OneDrive\Documents\Trading Bot on Binance Futures Testnet\bot\client.py", line 77, in _signed_request
+    with urlopen(request, timeout=self.timeout) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\MY  PC\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
